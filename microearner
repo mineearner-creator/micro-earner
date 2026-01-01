@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MicroEarners - Earn daily income through referrals and micro-investments. Get up to 20% referral commission. Withdraw to Easypaisa/JazzCash.">
+    <meta name="keywords" content="micro earners, earn money online, referral income, daily earnings, Pakistan earning, online income, passive income, investment plans">
+    <meta name="author" content="MicroEarners">
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR_AD_CLIENT_ID" crossorigin="anonymous"></script>
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="MicroEarners - Earn Daily Without Work">
+    <meta property="og:description" content="Join now and start earning PKR 6 daily with PKR 300 plan. Get up to 20% referral commission.">
+    <meta property="og:image" content="https://microearners.com/og-image.jpg">
+    <meta property="og:url" content="https://microearners.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MicroEarners Platform">
+    <meta name="twitter:description" content="Earn PKR 6 daily automatically with PKR 300 investment">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏆</text></svg>">
+    
+    <title>MicroEarners - Earn PKR 6 Daily | Up to 20% Referral Commission</title>
+    
+    <style>
+        /* CSS Variables - Black & Gold Theme */
+        :root {
+            --primary-gold: #FFD700;
+            --dark-gold: #D4AF37;
+            --light-gold: #FFF8DC;
+            --black: #000000;
+            --dark-bg: #0a0a0a;
+            --darker-bg: #050505;
+            --gray-dark: #1a1a1a;
+            --gray-medium: #2d2d2d;
+            --gray-light: #444444;
+            --text-light: #f5f5f5;
+            --text-gray: #b0b0b0;
+            --success: #00C853;
+            --warning: #FFD700;
+            --danger: #ff4444;
+            --shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+            --glow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, var(--darker-bg) 100%);
+            color: var(--text-light);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--primary-gold);
+            box-shadow: var(--glow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: white;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+            filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 600;
+            transition: var(--transition);
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            color: var(--primary-gold);
+            background: rgba(255, 215, 0, 0.1);
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .balance {
+            background: linear-gradient(135deg, var(--primary-gold), var(--dark-gold));
+            color: var(--black);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 800;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.9), rgba(5, 5, 5, 0.95));
+            border: 2px solid var(--primary-gold);
+            border-radius: var(--radius);
+            padding: 4rem 2rem;
+            margin: 2rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(135deg, var(--primary-gold), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 800;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-gold), var(--dark-gold));
+            color: var(--black);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.5);
+            background: linear-gradient(135deg, var(--dark-gold), var(--primary-gold));
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary-gold);
+            border: 2px solid var(--primary-gold);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-gold);
+            color: var(--black);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Features Section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            padding: 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--gray-light);
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+            box-shadow: var(--glow);
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: -1px;
+            left: -1px;
+            right: -1px;
+            bottom: -1px;
+            border-radius: var(--radius);
+            background: linear-gradient(135deg, var(--primary-gold), transparent);
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover::before {
+            opacity: 0.3;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-gold);
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+        }
+
+        .feature-card h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Plans Section */
+        .plans-section {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            border: 2px solid var(--gray-light);
+            border-radius: var(--radius);
+            padding: 3rem;
+            margin: 4rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary-gold);
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .plan-card {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            border: 2px solid var(--gray-light);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .plan-card:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-5px);
+            box-shadow: var(--glow);
+        }
+
+        .plan-card.popular {
+            border-color: var(--primary-gold);
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(10, 10, 10, 0.9));
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--primary-gold), var(--dark-gold));
+            color: var(--black);
+            padding: 0.3rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+
+        .plan-name {
+            font-size: 1.8rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+        }
+
+        .plan-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-gold);
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .plan-price span {
+            font-size: 1rem;
+            color: var(--text-gray);
+        }
+
+        .plan-features {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .plan-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--gray-light);
+            color: var(--text-light);
+        }
+
+        .plan-features li:last-child {
+            border-bottom: none;
+        }
+
+        .daily-earning {
+            background: linear-gradient(135deg, rgba(0, 200, 83, 0.2), rgba(0, 200, 83, 0.1));
+            color: var(--success);
+            padding: 0.8rem;
+            border-radius: var(--radius);
+            font-weight: 800;
+            margin: 1rem 0;
+            border: 1px solid rgba(0, 200, 83, 0.3);
+        }
+
+        /* Referral System */
+        .referral-system {
+            background: linear-gradient(135deg, var(--black), var(--gray-dark));
+            border: 2px solid var(--primary-gold);
+            border-radius: var(--radius);
+            padding: 3rem;
+            margin: 4rem 0;
+            box-shadow: var(--glow);
+        }
+
+        .referral-box {
+            background: rgba(255, 215, 0, 0.05);
+            border-radius: var(--radius);
+            padding: 2rem;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .referral-code {
+            background: var(--gray-dark);
+            color: var(--primary-gold);
+            padding: 1.2rem;
+            border-radius: var(--radius);
+            font-family: monospace;
+            font-size: 1.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin: 1rem 0;
+            border: 2px dashed var(--primary-gold);
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        .referral-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            text-align: center;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-gold);
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Withdrawal Section */
+        .withdrawal-section {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            border: 2px solid var(--gray-light);
+            border-radius: var(--radius);
+            padding: 3rem;
+            margin: 4rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .withdrawal-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary-gold);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            background: var(--gray-dark);
+            border: 2px solid var(--gray-light);
+            border-radius: var(--radius);
+            font-size: 1rem;
+            transition: var(--transition);
+            color: var(--text-light);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+        }
+
+        /* AdSense Sections */
+        .ads-container {
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .ad-placeholder {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            border: 2px dashed var(--primary-gold);
+            border-radius: var(--radius);
+            padding: 2rem;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: var(--text-gray);
+        }
+
+        .ad-placeholder h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-gold);
+        }
+
+        /* Dashboard */
+        .dashboard {
+            display: none;
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+            border: 2px solid var(--gray-light);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, var(--gray-medium), var(--gray-light));
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary-gold);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--black), var(--gray-dark));
+            color: var(--text-light);
+            padding: 3rem 0;
+            margin-top: 4rem;
+            border-top: 2px solid var(--primary-gold);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--primary-gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: var(--transition);
+            display: block;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-gold);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid var(--gray-light);
+            color: var(--text-gray);
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, var(--gray-dark), var(--gray-medium));
+            padding: 2rem;
+            border-radius: var(--radius);
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            border: 2px solid var(--primary-gold);
+            box-shadow: var(--glow);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .modal-header h2 {
+            color: var(--primary-gold);
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-gray);
+            transition: var(--transition);
+        }
+
+        .close-modal:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .plans-section,
+            .referral-system,
+            .withdrawal-section {
+                padding: 2rem 1rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .btn {
+                width: 100%;
+                margin-bottom: 0.5rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { text-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+            50% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.8); }
+        }
+
+        .glow-text {
+            animation: glow 3s infinite;
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--dark-gold));
+            color: var(--black);
+            padding: 1rem 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--glow);
+            display: none;
+            z-index: 1001;
+            animation: slideIn 0.3s ease-out;
+            font-weight: 700;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: var(--gray-light);
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-gold), var(--dark-gold));
+            width: 0%;
+            transition: width 1s ease;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Contact Info Styles */
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-light);
+        }
+
+        .contact-icon {
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🏆</span>
+                Micro<span>Earners</span>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#plans">Plans</a></li>
+                    <li><a href="#referrals">Referrals</a></li>
+                    <li><a href="#withdraw">Withdraw</a></li>
+                    <li><a href="#dashboard" onclick="showDashboard()">Dashboard</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-info">
+                <div class="balance">PKR <span id="userBalance">0</span></div>
+                <button class="btn btn-secondary" onclick="showModal('loginModal')" id="loginBtn">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container hero fade-in" id="home">
+        <h1>Earn <span class="pulse glow-text">PKR 6 Daily</span> Without Any Work!</h1>
+        <p>Join MicroEarners platform. Invest once, earn daily automatically. Get up to 20% referral commission. Withdraw anytime to Easypaisa or JazzCash.</p>
+        
+        <div class="cta-buttons">
+            <button class="btn btn-primary" onclick="showModal('registerModal')">
+                <span>🚀</span> Start Earning Now
+            </button>
+            <button class="btn btn-secondary" onclick="showModal('loginModal')">
+                <span>🔑</span> Member Login
+            </button>
+        </div>
+        
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Daily Auto Income</h3>
+                <p>PKR 6 added automatically every day to your wallet</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>20% Referral Commission</h3>
+                <p>Earn from your referrals' investments up to 4 levels</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💸</div>
+                <h3>Instant Withdrawal</h3>
+                <p>Withdraw to Easypaisa/JazzCash within 24 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AdSense Banner 1 -->
+    <div class="container ads-container">
+        <div class="ad-placeholder">
+            <h3>Ad Space 300x250</h3>
+            <p>Insert Google AdSense Ad Unit ID here</p>
+            <small>Example: ca-pub-1234567890123456/1234567890</small>
+        </div>
+    </div>
+
+    <!-- Plans Section -->
+    <section class="container plans-section fade-in" id="plans">
+        <h2 class="section-title">Investment Plans</h2>
+        <div class="plans-grid">
+            <!-- Plan 1: Starter (PKR 300) -->
+            <div class="plan-card popular">
+                <div class="popular-badge">Most Popular</div>
+                <div class="plan-name">Starter Plan</div>
+                <div class="plan-price">PKR <span id="plan1Amount">300</span></div>
+                
+                <div class="daily-earning">
+                    Daily Income: PKR <span id="plan1Daily">6</span>
+                </div>
+                
+                <ul class="plan-features">
+                    <li>✅ PKR 6 Daily Auto Income</li>
+                    <li>✅ 30 Days Duration</li>
+                    <li>✅ Total Return: PKR 180</li>
+                    <li>✅ 10% Referral Commission</li>
+                    <li>✅ 24/7 Support</li>
+                </ul>
+                
+                <button class="btn btn-primary" onclick="investInPlan(1)">
+                    Invest Now
+                </button>
+            </div>
+
+            <!-- Plan 2: Basic (PKR 1000) -->
+            <div class="plan-card">
+                <div class="plan-name">Basic Plan</div>
+                <div class="plan-price">PKR <span id="plan2Amount">1000</span></div>
+                
+                <div class="daily-earning">
+                    Daily Income: PKR <span id="plan2Daily">25</span>
+                </div>
+                
+                <ul class="plan-features">
+                    <li>✅ PKR 25 Daily Auto Income</li>
+                    <li>✅ 60 Days Duration</li>
+                    <li>✅ Total Return: PKR 1500</li>
+                    <li>✅ 12% Referral Commission</li>
+                    <li>✅ Priority Support</li>
+                </ul>
+                
+                <button class="btn btn-primary" onclick="investInPlan(2)">
+                    Invest Now
+                </button>
+            </div>
+
+            <!-- Plan 3: Silver (PKR 5000) -->
+            <div class="plan-card">
+                <div class="plan-name">Silver Plan</div>
+                <div class="plan-price">PKR <span id="plan3Amount">5000</span></div>
+                
+                <div class="daily-earning">
+                    Daily Income: PKR <span id="plan3Daily">150</span>
+                </div>
+                
+                <ul class="plan-features">
+                    <li>✅ PKR 150 Daily Auto Income</li>
+                    <li>✅ 90 Days Duration</li>
+                    <li>✅ Total Return: PKR 13,500</li>
+                    <li>✅ 15% Referral Commission</li>
+                    <li>✅ VIP Support</li>
+                </ul>
+                
+                <button class="btn btn-primary" onclick="investInPlan(3)">
+                    Invest Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- AdSense Banner 2 -->
+    <div class="container ads-container">
+        <div class="ad-placeholder">
+            <h3>Ad Space 728x90</h3>
+            <p>Insert Google AdSense Leaderboard Ad here</p>
+            <small>Place this ad between sections for better CTR</small>
+        </div>
+    </div>
+
+    <!-- Referral System -->
+    <section class="container referral-system fade-in" id="referrals">
+        <h2 class="section-title">Referral System</h2>
+        
+        <div class="referral-box">
+            <h3 style="margin-bottom: 1rem;">Earn Up to 20% Commission</h3>
+            <p style="color: var(--text-gray);">Share your referral link and earn commission from up to 4 levels</p>
+            
+            <div class="referral-code" id="userReferralCode">
+                Loading...
+            </div>
+            
+            <button class="btn btn-primary" onclick="copyReferralLink()" style="width: 100%;">
+                <span>📋</span> Copy Referral Link
+            </button>
+            
+            <div class="referral-stats">
+                <div class="stat-card">
+                    <div class="stat-label">Direct Referrals</div>
+                    <div class="stat-value" id="directRefs">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Total Commission</div>
+                    <div class="stat-value" id="totalCommission">PKR 0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Today's Earnings</div>
+                    <div class="stat-value" id="todayEarnings">PKR 6</div>
+                </div>
+            </div>
+            
+            <h4 style="margin-top: 2rem;">Referral Commission Structure:</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1rem; border-radius: var(--radius); border: 1px solid rgba(255, 215, 0, 0.2);">
+                    <strong style="color: var(--primary-gold);">Level 1:</strong> 10% Commission
+                </div>
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1rem; border-radius: var(--radius); border: 1px solid rgba(255, 215, 0, 0.2);">
+                    <strong style="color: var(--primary-gold);">Level 2:</strong> 5% Commission
+                </div>
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1rem; border-radius: var(--radius); border: 1px solid rgba(255, 215, 0, 0.2);">
+                    <strong style="color: var(--primary-gold);">Level 3:</strong> 3% Commission
+                </div>
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1rem; border-radius: var(--radius); border: 1px solid rgba(255, 215, 0, 0.2);">
+                    <strong style="color: var(--primary-gold);">Level 4:</strong> 2% Commission
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Withdrawal Section -->
+    <section class="container withdrawal-section fade-in" id="withdraw">
+        <h2 class="section-title">Withdraw Earnings</h2>
+        
+        <div class="withdrawal-form">
+            <div class="form-group">
+                <label>Withdrawal Amount (Minimum PKR 50)</label>
+                <input type="number" id="withdrawAmount" class="form-control" placeholder="Enter amount" min="50">
+            </div>
+            
+            <div class="form-group">
+                <label>Select Payment Method</label>
+                <select id="paymentMethod" class="form-control">
+                    <option value="">Choose method</option>
+                    <option value="easypaisa">Easypaisa</option>
+                    <option value="jazzcash">JazzCash</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Account Number</label>
+                <input type="text" id="accountNumber" class="form-control" placeholder="Enter your account number">
+            </div>
+            
+            <button class="btn btn-primary" onclick="processWithdrawal()" style="width: 100%;">
+                <span>💸</span> Request Withdrawal
+            </button>
+            
+            <div style="margin-top: 2rem; padding: 1rem; background: rgba(255, 255, 255, 0.05); border-radius: var(--radius); border: 1px solid var(--gray-light);">
+                <h4>Recent Withdrawals</h4>
+                <div id="withdrawalHistory">
+                    <p style="color: var(--text-gray); text-align: center;">No withdrawals yet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Dashboard -->
+    <section class="container dashboard" id="dashboardSection">
+        <h2 class="section-title">My Dashboard</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-label">Total Balance</div>
+                <div class="stat-value" id="dashboardBalance">PKR 0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Active Investment</div>
+                <div class="stat-value" id="activeInvestment">PKR 0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Daily Earnings</div>
+                <div class="stat-value" id="dailyEarnings">PKR 6</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Total Earned</div>
+                <div class="stat-value" id="totalEarned">PKR 0</div>
+            </div>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+            <div>
+                <h3 style="color: var(--primary-gold); margin-bottom: 1rem;">My Referrals</h3>
+                <div id="referralList" style="background: rgba(255, 255, 255, 0.05); padding: 1rem; border-radius: var(--radius); min-height: 200px; border: 1px solid var(--gray-light);">
+                    Loading referrals...
+                </div>
+            </div>
+            <div>
+                <h3 style="color: var(--primary-gold); margin-bottom: 1rem;">Recent Activity</h3>
+                <div id="activityLog" style="background: rgba(255, 255, 255, 0.05); padding: 1rem; border-radius: var(--radius); min-height: 200px; border: 1px solid var(--gray-light);">
+                    Loading activity...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AdSense Banner 3 -->
+    <div class="container ads-container">
+        <div class="ad-placeholder">
+            <h3>Ad Space 336x280</h3>
+            <p>Insert Google AdSense Large Rectangle here</p>
+            <small>High visibility area for maximum revenue</small>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>MicroEarners</h3>
+                <p style="color: var(--text-gray);">Earn daily income through smart micro-investments and referrals. Start with just PKR 300.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#plans">Plans</a></li>
+                    <li><a href="#referrals">Referrals</a></li>
+                    <li><a href="#withdraw">Withdraw</a></li>
+                    <li><a href="#" onclick="showDashboard()">Dashboard</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="showModal('termsModal')">Terms & Conditions</a></li>
+                    <li><a href="#" onclick="showModal('privacyModal')">Privacy Policy</a></li>
+                    <li><a href="#" onclick="showModal('disclaimerModal')">Disclaimer</a></li>
+                    <li><a href="#" onclick="showModal('contactModal')">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>mineearners@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span>0370-9198553</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Pakistan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container copyright">
+            <p>© 2024 MicroEarners Platform. All rights reserved.</p>
+            <p style="font-size: 0.9rem; margin-top: 0.5rem;">Contact us at mineearners@gmail.com | Call: 0370-9198553</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Member Login</h2>
+                <button class="close-modal" onclick="closeModal('loginModal')">×</button>
+            </div>
+            <div class="form-group">
+                <label>Email or Phone</label>
+                <input type="text" id="loginEmail" class="form-control" placeholder="Enter email or phone">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword" class="form-control" placeholder="Enter password">
+            </div>
+            <button class="btn btn-primary" onclick="loginUser()" style="width: 100%;">Login</button>
+            <p style="text-align: center; margin-top: 1rem; color: var(--text-gray);">
+                Don't have an account? <a href="#" onclick="closeModal('loginModal'); showModal('registerModal');" style="color: var(--primary-gold);">Register here</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Account</h2>
+                <button class="close-modal" onclick="closeModal('registerModal')">×</button>
+            </div>
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="regName" class="form-control" placeholder="Enter full name">
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="regEmail" class="form-control" placeholder="Enter email">
+            </div>
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="regPhone" class="form-control" placeholder="Enter phone number">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="regPassword" class="form-control" placeholder="Create password">
+            </div>
+            <div class="form-group">
+                <label>Referral Code (Optional)</label>
+                <input type="text" id="regReferral" class="form-control" placeholder="Enter referral code if any">
+            </div>
+            <button class="btn btn-primary" onclick="registerUser()" style="width: 100%;">Register Now</button>
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Terms & Conditions</h2>
+                <button class="close-modal" onclick="closeModal('termsModal')">×</button>
+            </div>
+            <div style="max-height: 400px; overflow-y: auto; color: var(--text-light);">
+                <p><strong>MicroEarners Platform Terms</strong></p>
+                <p>1. Users must be at least 18 years old.</p>
+                <p>2. All investments carry risk.</p>
+                <p>3. Daily earnings are guaranteed as per plan.</p>
+                <p>4. Withdrawals processed within 24 hours.</p>
+                <p>5. Referral commissions are paid instantly.</p>
+                <p>6. Platform reserves right to modify plans.</p>
+                <p>7. Contact support: mineearners@gmail.com</p>
+                <p>8. Phone support: 0370-9198553</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Contact MicroEarners</h2>
+                <button class="close-modal" onclick="closeModal('contactModal')">×</button>
+            </div>
+            <div style="color: var(--text-light);">
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <div style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;">🏆</div>
+                    <h3 style="color: var(--primary-gold);">Get in Touch</h3>
+                </div>
+                
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1.5rem; border-radius: var(--radius); border: 1px solid rgba(255, 215, 0, 0.2); margin-bottom: 1.5rem;">
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 1rem;">
+                        <div style="font-size: 1.5rem; color: var(--primary-gold);">📧</div>
+                        <div>
+                            <div style="font-weight: bold; color: var(--primary-gold);">Email Support</div>
+                            <div>mineearners@gmail.com</div>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 1rem;">
+                        <div style="font-size: 1.5rem; color: var(--primary-gold);">📞</div>
+                        <div>
+                            <div style="font-weight: bold; color: var(--primary-gold);">Phone Support</div>
+                            <div>0370-9198553</div>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="font-size: 1.5rem; color: var(--primary-gold);">⏰</div>
+                        <div>
+                            <div style="font-weight: bold; color: var(--primary-gold);">Support Hours</div>
+                            <div>24/7 Support Available</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <p style="text-align: center; color: var(--text-gray);">
+                    We're here to help you with any questions about your earnings, withdrawals, or referrals.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <span id="notificationMessage">Success!</span>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Global Variables
+        let user = null;
+        let userData = {
+            balance: 0,
+            totalEarned: 0,
+            referrals: [],
+            investments: [],
+            withdrawals: []
+        };
+
+        // Load user data from localStorage
+        function loadUserData() {
+            const savedData = localStorage.getItem('microEarnersUser');
+            if (savedData) {
+                userData = JSON.parse(savedData);
+                user = { loggedIn: true };
+                updateUI();
+            }
+        }
+
+        // Save user data to localStorage
+        function saveUserData() {
+            localStorage.setItem('microEarnersUser', JSON.stringify(userData));
+        }
+
+        // Show modal
+        function showModal(modalId) {
+            document.getElementById(modalId).style.display = 'flex';
+        }
+
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Show notification
+        function showNotification(message, type = 'success') {
+            const notification = document.getElementById('notification');
+            notification.style.background = type === 'success' 
+                ? 'linear-gradient(135deg, var(--primary-gold), var(--dark-gold))' 
+                : 'linear-gradient(135deg, var(--danger), #ff0000)';
+            document.getElementById('notificationMessage').textContent = message;
+            notification.style.display = 'block';
+            
+            setTimeout(() => {
+                notification.style.display = 'none';
+            }, 3000);
+        }
+
+        // Register new user
+        function registerUser() {
+            const name = document.getElementById('regName').value;
+            const email = document.getElementById('regEmail').value;
+            const phone = document.getElementById('regPhone').value;
+            const password = document.getElementById('regPassword').value;
+            const referral = document.getElementById('regReferral').value;
+
+            if (!name || !email || !phone || !password) {
+                showNotification('Please fill all fields', 'error');
+                return;
+            }
+
+            // Generate referral code
+            const referralCode = 'ME' + Math.random().toString(36).substr(2, 6).toUpperCase();
+
+            // Create user
+            user = {
+                name,
+                email,
+                phone,
+                referralCode,
+                loggedIn: true,
+                joinDate: new Date().toISOString()
+            };
+
+            // Initialize user data
+            userData = {
+                balance: 50, // Welcome bonus
+                totalEarned: 50,
+                referrals: [],
+                investments: [],
+                withdrawals: [],
+                referralCount: 0,
+                totalCommission: 0
+            };
+
+            // If referred, add commission to referrer
+            if (referral) {
+                userData.referredBy = referral;
+                // In real system, this would add commission to referrer
+            }
+
+            saveUserData();
+            updateUI();
+            closeModal('registerModal');
+            showNotification('Registration successful! PKR 50 bonus added.');
+        }
+
+        // Login user
+        function loginUser() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+
+            if (!email || !password) {
+                showNotification('Please enter credentials', 'error');
+                return;
+            }
+
+            // For demo, auto login
+            user = {
+                name: "Demo User",
+                email: email,
+                referralCode: "ME" + Math.random().toString(36).substr(2, 6).toUpperCase(),
+                loggedIn: true
+            };
+
+            loadUserData();
+            updateUI();
+            closeModal('loginModal');
+            showNotification('Login successful!');
+        }
+
+        // Update UI with user data
+        function updateUI() {
+            if (user && user.loggedIn) {
+                // Update balance
+                document.getElementById('userBalance').textContent = userData.balance.toFixed(2);
+                document.getElementById('dashboardBalance').textContent = 'PKR ' + userData.balance.toFixed(2);
+                document.getElementById('totalEarned').textContent = 'PKR ' + userData.totalEarned.toFixed(2);
+                
+                // Update referral code
+                document.getElementById('userReferralCode').textContent = user.referralCode;
+                document.getElementById('directRefs').textContent = userData.referralCount || 0;
+                document.getElementById('totalCommission').textContent = 'PKR ' + (userData.totalCommission || 0).toFixed(2);
+                
+                // Update login button
+                document.getElementById('loginBtn').textContent = user.name.split(' ')[0];
+                document.getElementById('loginBtn').onclick = () => showDashboard();
+                
+                // Calculate active investment
+                const activeInvestment = userData.investments.reduce((sum, inv) => {
+                    return sum + (inv.status === 'active' ? inv.amount : 0);
+                }, 0);
+                document.getElementById('activeInvestment').textContent = 'PKR ' + activeInvestment.toFixed(2);
+                
+                // Update daily earnings (PKR 6 minimum)
+                const dailyEarnings = Math.max(6, activeInvestment * 0.02); // 2% daily minimum
+                document.getElementById('dailyEarnings').textContent = 'PKR ' + dailyEarnings.toFixed(2);
+                document.getElementById('todayEarnings').textContent = 'PKR ' + dailyEarnings.toFixed(2);
+                
+                // Update referral list
+                updateReferralList();
+                
+                // Update activity log
+                updateActivityLog();
+                
+                // Update withdrawal history
+                updateWithdrawalHistory();
+            }
+        }
+
+        // Invest in a plan
+        function investInPlan(planId) {
+            if (!user || !user.loggedIn) {
+                showNotification('Please login first', 'error');
+                showModal('loginModal');
+                return;
+            }
+
+            const plans = {
+                1: { amount: 300, daily: 6, name: 'Starter' },
+                2: { amount: 1000, daily: 25, name: 'Basic' },
+                3: { amount: 5000, daily: 150, name: 'Silver' }
+            };
+
+            const plan = plans[planId];
+            
+            if (userData.balance < plan.amount) {
+                showNotification('Insufficient balance', 'error');
+                return;
+            }
+
+            // Deduct amount and add investment
+            userData.balance -= plan.amount;
+            userData.investments.push({
+                planId,
+                amount: plan.amount,
+                dailyEarning: plan.daily,
+                startDate: new Date().toISOString(),
+                status: 'active',
+                name: plan.name
+            });
+
+            // Add activity log
+            userData.totalEarned += plan.amount; // For demo
+            userData.balance += plan.amount; // Return amount for demo
+
+            saveUserData();
+            updateUI();
+            
+            showNotification(`Successfully invested in ${plan.name} Plan! PKR ${plan.daily} will be added daily.`);
+            
+            // Start auto income for this plan
+            startAutoIncome(planId, plan.daily);
+        }
+
+        // Start auto income
+        function startAutoIncome(planId, dailyAmount) {
+            // In real system, this would be server-side
+            // For demo, we'll simulate auto income
+            const autoIncomeInterval = setInterval(() => {
+                if (user && user.loggedIn) {
+                    userData.balance += parseFloat(dailyAmount);
+                    userData.totalEarned += parseFloat(dailyAmount);
+                    
+                    // Add activity log
+                    const activity = {
+                        type: 'daily_income',
+                        amount: parseFloat(dailyAmount),
+                        date: new Date().toISOString(),
+                        description: `Daily income from Plan ${planId}`
+                    };
+                    
+                    if (!userData.activities) userData.activities = [];
+                    userData.activities.unshift(activity);
+                    
+                    saveUserData();
+                    updateUI();
+                    
+                    // Show notification every 10 seconds for demo
+                    showNotification(`PKR ${dailyAmount} added to your balance!`);
+                } else {
+                    clearInterval(autoIncomeInterval);
+                }
+            }, 10000); // 10 seconds for demo (would be 24 hours in real)
+        }
+
+        // Process withdrawal
+        function processWithdrawal() {
+            if (!user || !user.loggedIn) {
+                showNotification('Please login first', 'error');
+                return;
+            }
+
+            const amount = parseFloat(document.getElementById('withdrawAmount').value);
+            const method = document.getElementById('paymentMethod').value;
+            const account = document.getElementById('accountNumber').value;
+
+            if (!amount || amount < 50) {
+                showNotification('Minimum withdrawal is PKR 50', 'error');
+                return;
+            }
+
+            if (amount > userData.balance) {
+                showNotification('Insufficient balance', 'error');
+                return;
+            }
+
+            if (!method) {
+                showNotification('Please select payment method', 'error');
+                return;
+            }
+
+            if (!account) {
+                showNotification('Please enter account number', 'error');
+                return;
+            }
+
+            // Process withdrawal
+            userData.balance -= amount;
+            userData.totalWithdrawn = (userData.totalWithdrawn || 0) + amount;
+            
+            const withdrawal = {
+                id: 'WD' + Date.now(),
+                amount,
+                method,
+                account: account.substring(0, 4) + '****' + account.substring(account.length - 4),
+                date: new Date().toISOString(),
+                status: 'pending'
+            };
+
+            if (!userData.withdrawals) userData.withdrawals = [];
+            userData.withdrawals.unshift(withdrawal);
+
+            saveUserData();
+            updateUI();
+
+            // Clear form
+            document.getElementById('withdrawAmount').value = '';
+            document.getElementById('paymentMethod').value = '';
+            document.getElementById('accountNumber').value = '';
+
+            showNotification(`Withdrawal request of PKR ${amount} submitted! Will be processed within 24 hours.`);
+        }
+
+        // Update withdrawal history
+        function updateWithdrawalHistory() {
+            const historyDiv = document.getElementById('withdrawalHistory');
+            if (!userData.withdrawals || userData.withdrawals.length === 0) {
+                historyDiv.innerHTML = '<p style="color: var(--text-gray); text-align: center;">No withdrawals yet</p>';
+                return;
+            }
+
+            let html = '';
+            userData.withdrawals.slice(0, 5).forEach(w => {
+                html += `
+                    <div style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-light);">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span style="color: var(--primary-gold);">${w.method.toUpperCase()}</span>
+                            <span style="font-weight: bold; color: var(--text-light);">PKR ${w.amount}</span>
+                        </div>
+                        <div style="font-size: 0.9rem; color: var(--text-gray);">
+                            ${new Date(w.date).toLocaleDateString()} • ${w.account}
+                        </div>
+                    </div>
+                `;
+            });
+
+            historyDiv.innerHTML = html;
+        }
+
+        // Copy referral link
+        function copyReferralLink() {
+            if (!user || !user.loggedIn) {
+                showNotification('Please login first', 'error');
+                return;
+            }
+
+            const link = `https://microearners.com/ref/${user.referralCode}`;
+            navigator.clipboard.writeText(link).then(() => {
+                showNotification('Referral link copied to clipboard!');
+            });
+        }
+
+        // Show dashboard
+        function showDashboard() {
+            if (!user || !user.loggedIn) {
+                showModal('loginModal');
+                return;
+            }
+
+            document.getElementById('dashboardSection').style.display = 'block';
+            window.scrollTo({
+                top: document.getElementById('dashboardSection').offsetTop,
+                behavior: 'smooth'
+            });
+            updateUI();
+        }
+
+        // Update referral list
+        function updateReferralList() {
+            const listDiv = document.getElementById('referralList');
+            if (!userData.referrals || userData.referrals.length === 0) {
+                listDiv.innerHTML = '<p style="color: var(--text-gray); text-align: center;">No referrals yet</p>';
+                return;
+            }
+
+            let html = '';
+            userData.referrals.forEach(ref => {
+                html += `
+                    <div style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-light);">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-light);">${ref.name}</span>
+                            <span style="color: var(--primary-gold); font-weight: bold;">PKR ${ref.commission}</span>
+                        </div>
+                        <div style="font-size: 0.9rem; color: var(--text-gray);">
+                            Joined: ${new Date(ref.date).toLocaleDateString()}
+                        </div>
+                    </div>
+                `;
+            });
+
+            listDiv.innerHTML = html;
+        }
+
+        // Update activity log
+        function updateActivityLog() {
+            const logDiv = document.getElementById('activityLog');
+            const activities = userData.activities || [];
+            
+            if (activities.length === 0) {
+                // Add some demo activities
+                const demoActivities = [
+                    { type: 'daily_income', amount: 6, date: new Date().toISOString(), description: 'Daily auto income' },
+                    { type: 'investment', amount: 300, date: new Date(Date.now() - 86400000).toISOString(), description: 'Starter Plan investment' },
+                    { type: 'referral', amount: 30, date: new Date(Date.now() - 172800000).toISOString(), description: 'Referral commission' }
+                ];
+                
+                userData.activities = demoActivities;
+                saveUserData();
+            }
+
+            let html = '';
+            userData.activities.slice(0, 5).forEach(act => {
+                const icon = act.type === 'daily_income' ? '💰' : 
+                            act.type === 'investment' ? '💼' : 
+                            act.type === 'referral' ? '👥' : '📊';
+                
+                html += `
+                    <div style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-light);">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 1.2rem; color: var(--primary-gold);">${icon}</span>
+                            <div style="flex: 1; margin-left: 0.5rem;">
+                                <div style="color: var(--text-light);">${act.description}</div>
+                                <div style="font-size: 0.9rem; color: var(--text-gray);">
+                                    ${new Date(act.date).toLocaleDateString()}
+                                </div>
+                            </div>
+                            <span style="font-weight: bold; color: ${act.amount > 0 ? 'var(--primary-gold)' : 'var(--danger)'}">
+                                ${act.amount > 0 ? '+' : ''}PKR ${act.amount}
+                            </span>
+                        </div>
+                    </div>
+                `;
+            });
+
+            logDiv.innerHTML = html;
+        }
+
+        // Simulate adding referral (for demo)
+        function simulateReferral() {
+            if (!user || !user.loggedIn) return;
+            
+            const names = ['Ali Khan', 'Fatima Ahmed', 'Usman Malik', 'Sana Javed', 'Bilal Hassan'];
+            const name = names[Math.floor(Math.random() * names.length)];
+            const commission = Math.floor(Math.random() * 100) + 10;
+            
+            if (!userData.referrals) userData.referrals = [];
+            userData.referrals.unshift({
+                name,
+                commission,
+                date: new Date().toISOString()
+            });
+            
+            userData.referralCount = (userData.referralCount || 0) + 1;
+            userData.totalCommission = (userData.totalCommission || 0) + commission;
+            userData.balance += commission;
+            userData.totalEarned += commission;
+            
+            // Add activity
+            if (!userData.activities) userData.activities = [];
+            userData.activities.unshift({
+                type: 'referral',
+                amount: commission,
+                date: new Date().toISOString(),
+                description: `Commission from ${name}`
+            });
+            
+            saveUserData();
+            updateUI();
+        }
+
+        // Auto-simulate events for demo
+        function startDemoSimulation() {
+            // Simulate referral every 30 seconds
+            setInterval(() => {
+                if (user && user.loggedIn && Math.random() > 0.7) {
+                    simulateReferral();
+                }
+            }, 30000);
+            
+            // Auto-add daily income every 15 seconds for demo
+            setInterval(() => {
+                if (user && user.loggedIn) {
+                    const dailyAmount = 6; // PKR 6 minimum
+                    userData.balance += dailyAmount;
+                    userData.totalEarned += dailyAmount;
+                    
+                    if (!userData.activities) userData.activities = [];
+                    userData.activities.unshift({
+                        type: 'daily_income',
+                        amount: dailyAmount,
+                        date: new Date().toISOString(),
+                        description: 'Daily auto income'
+                    });
+                    
+                    saveUserData();
+                    updateUI();
+                }
+            }, 15000);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            // Close modal when clicking outside
+            window.onclick = (event) => {
+                if (event.target.classList.contains('modal')) {
+                    event.target.style.display = 'none';
+                }
+            };
+            
+            // Load any existing user data
+            loadUserData();
+            
+            // Start demo simulation
+            startDemoSimulation();
+            
+            // Update withdrawal history
+            updateWithdrawalHistory();
+            
+            // Add sample data for new users
+            if (!user) {
+                // Show welcome notification after 2 seconds
+                setTimeout(() => {
+                    if (!user) {
+                        showNotification('Register now and get PKR 50 welcome bonus!');
+                    }
+                }, 2000);
+            }
+        });
+
+        // SEO: Update page title dynamically
+        document.title = "MicroEarners - Earn PKR 6 Daily | " + 
+                        (user && user.loggedIn ? "Welcome " + (user.name || "Member") : "Join Now");
+
+        // Structured Data for SEO
+        const structuredData = {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "MicroEarners Platform",
+            "description": "Earn daily income through smart micro-investments and referrals",
+            "url": "https://microearners.com",
+            "email": "mineearners@gmail.com",
+            "telephone": "+923709198553",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+92-370-9198553",
+                "contactType": "customer service",
+                "email": "mineearners@gmail.com"
+            }
+        };
+
+        // Add structured data to page
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.textContent = JSON.stringify(structuredData);
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>
